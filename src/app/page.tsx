@@ -1,9 +1,10 @@
-import Banner from "@/features/home/component/banner";
+import MainPage from "@/features/home/page";
+
 
 export default function Home() {
   return (
-    <div className="container mx-auto">
-      <Banner />
+    <div className="">
+      <MainPage />
     </div>
   );
 }

@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 const NavBar = () => {
   return (
-    <NavigationMenu className="w-full max-w-none bg-gradient-to-r from-blue-700 to-blue-900 p-4 shadow-lg rounded-b-xl">
+    <NavigationMenu className="w-full max-w-none p-4 shadow-lg rounded-b-xl">
       <div className="container mx-auto flex justify-between items-center px-4">
         <div className="flex items-center space-x-3">
           <img
@@ -19,7 +19,7 @@ const NavBar = () => {
             alt="Football Academy Logo"
             className="w-10 h-10 rounded-full border-2 border-white shadow-md"
           />
-          <span className="text-white text-2xl font-extrabold tracking-tight font-inter">
+          <span className="text-black text-2xl font-extrabold tracking-tight font-inter">
            {/* Parashuram Football Academy */}
            পরশুরাম ফুটবল একাডেমি 
           </span>
@@ -27,40 +27,44 @@ const NavBar = () => {
 
         <NavigationMenuList className="flex space-x-8">
           <NavigationMenuItem>
-            <Link href="/" legacyBehavior passHref>
-              <NavigationMenuLink
+            <Link href="/"  passHref
                 className={cn(
                   navigationMenuTriggerStyle(), 
                   "text-black transition duration-300 ease-in-out font-semibold text-lg py-2 px-3 rounded-md hover:bg-gray-300"
                 )}
               >
                 Home
-              </NavigationMenuLink>
-            </Link>
+              </Link>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <Link href="/about" legacyBehavior passHref>
-              <NavigationMenuLink
+            <Link href="/about"  passHref
                 className={cn(
                   navigationMenuTriggerStyle(),
                   "text-black transition duration-300 ease-in-out font-semibold text-lg py-2 px-3 rounded-md hover:bg-gray-300"
                 )}
               >
                 About
-              </NavigationMenuLink>
-            </Link>
+              </Link>
           </NavigationMenuItem>
           <NavigationMenuItem>
-            <Link href="/members" legacyBehavior passHref>
-              <NavigationMenuLink
+            <Link href="/members"  passHref
                 className={cn(
                   navigationMenuTriggerStyle(),
                   "text-black transition duration-300 ease-in-out font-semibold text-lg py-2 px-3 rounded-md hover:bg-gray-300"
                 )}
               >
-                Members
-              </NavigationMenuLink>
-            </Link>
+                News
+              </Link>
+          </NavigationMenuItem>
+          <NavigationMenuItem>
+            <Link href="/members"  passHref
+                className={cn(
+                  navigationMenuTriggerStyle(),
+                  "text-black transition duration-300 ease-in-out font-semibold text-lg py-2 px-3 rounded-md hover:bg-gray-300"
+                )}
+              >
+                Players
+              </Link>
           </NavigationMenuItem>
         </NavigationMenuList>
       </div>
